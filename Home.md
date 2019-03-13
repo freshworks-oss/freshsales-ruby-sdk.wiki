@@ -1,1 +1,1 @@
-Welcome to the freshsales-ruby-sdk wiki!
+Welcome to the freshsales-ruby-sdk wiki
